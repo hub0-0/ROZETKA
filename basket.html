@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button class="cart-button" onclick="openCart()">
+        🛒
+        <span id="cart-count">0</span>
+    </button>
+    
+    <div class="cart-window" id="cart">
+        <div class="cart-header">
+            <h2>Мій кошик</h2>
+            <button onclick="closeCart()">✕</button>
+        </div>
+    
+        <div id="cart-items">
+            <p class="empty-cart">Ваш кошик порожній</p>
+        </div>
+
+        <div class="cart-footer">
+            <h3>Разом: <span id="total">0</span> ₴</h3>
+            <button class="checkout">Оформити замовлення</button>
+        </div>
+    </div>
+</body>
+</html>
